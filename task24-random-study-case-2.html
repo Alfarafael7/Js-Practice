@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title> javascript </title>
+    </head>
+    <body>
+
+        <script type="text/javascript">
+            var skorUser = 0;
+            var skorComputer = 0;
+
+            for(var counter = 1; counter <= 3; counter++){ 
+                
+                var pilihanUser = prompt('Ronde ' + counter + ': Masukkan pilihan (batu/gunting/kertas):');
+
+                var random_value = Math.floor(Math.random() * 3) + 1;
+                var pilihanComputer = '';
+                if(random_value == 1){
+                    pilihanComputer = 'batu';
+                } else if(random_value == 2){
+                    pilihanComputer = 'gunting';
+                } else {
+                    pilihanComputer = 'kertas';
+                }
+
+                var hasilRonde = '';
+
+                if(pilihanUser == pilihanComputer){
+                    hasilRonde = 'Draw';
+                } 
+
+                else if(pilihanUser == 'batu' && pilihanComputer == 'gunting'){
+                    hasilRonde = 'User Wins';
+                    skorUser++;
+                } else if(pilihanUser == 'gunting' && pilihanComputer == 'kertas'){
+                    hasilRonde = 'User Wins';
+                    skorUser++;
+                } else if(pilihanUser == 'kertas' && pilihanComputer == 'batu'){
+                    hasilRonde = 'User Wins';
+                    skorUser++;
+                } 
+                else {
+                    hasilRonde = 'Computer Wins';
+                    skorComputer++;
+                }
+                console.log('User ' + pilihanUser + ' Vs Computer ' + pilihanComputer + ' = ' + hasilRonde);
+            }
+
+            console.log('');
+            
+            if(skorUser > skorComputer){
+                console.log('User wins the game !');
+            } else if(skorComputer > skorUser){
+                console.log('Computer wins the game !');
+            } else {
+                console.log('Game Draw !');
+            }
+
+        </script>
+    </body>
+</html>

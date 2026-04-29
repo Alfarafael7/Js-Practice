@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title> javascript </title>
+    </head>
+    <body>
+
+        <script type="text/javascript">
+
+            var listElectric = "";
+            var listWater = "";
+            
+            for(var counter = 1; counter <= 3; counter++){
+                var namaPokemon = prompt('Masukkan nama pokemon ke-' + counter + ' (huruf kecil):');
+                if(namaPokemon == 'pikachu' || namaPokemon == 'raichu' || namaPokemon == 'elekid'){
+                    listElectric = listElectric + namaPokemon + ", ";
+                } 
+                else if(namaPokemon == 'squirtle' || namaPokemon == 'lapras' || namaPokemon == 'greninja'){
+                    listWater = listWater + namaPokemon + ", ";
+                } 
+            }
+            if (listElectric != "") {
+                console.log("list of electric : " + listElectric);
+            }
+            
+            if (listWater != "") {
+                console.log("list of water : " + listWater);
+            }
+
+        </script>
+    </body>
+</html>

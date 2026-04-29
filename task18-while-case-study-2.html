@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title> javascript </title>
+    </head>
+
+    <body>
+        <script type="text/javascript">
+            var total = 0;
+            var urutan = 1;
+            var angka = Number(prompt("Masukkan angka ke-" + urutan + "\n(Ketik -1 untuk berhenti)"));
+
+            while (angka != -1) {
+                total = total + angka;
+                urutan = urutan + 1;
+                angka = Number(prompt("Masukkan angka ke-" + urutan + "\n(Ketik -1 untuk berhenti)"));
+            }
+            console.log("Program selesai. Total jumlah angkanya adalah: " + total);
+        </script>
+    </body>
+</html>

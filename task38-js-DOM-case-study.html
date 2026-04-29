@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+        <title> javascript </title>
+    </head>
+    <body> 
+        
+        <div class="w3-container w3-margin-top" style="max-width: 550px; margin: auto;">
+            
+            <div class="w3-center w3-margin-bottom">
+                <h3><b>Create Account</b></h3>
+            </div>
+            
+            <table style="width: 100%; border-collapse: separate; border-spacing: 10px;">
+                <tr>
+                    <td style="width: 50%;">
+                        <input class="w3-input w3-light-grey w3-border-0" id="fname" type="text" placeholder="First Name">
+                    </td>
+                    <td style="width: 50%;">
+                        <input class="w3-input w3-light-grey w3-border-0" id="lname" type="text" placeholder="Last Name">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <input class="w3-input w3-light-grey w3-border-0" id="country" type="text" placeholder="Country">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input class="w3-input w3-light-grey w3-border-0" id="email" type="text" placeholder="Email Address">
+                    </td>
+                    <td>
+                        <input class="w3-input w3-light-grey w3-border-0" id="phone" type="text" placeholder="Phone Number">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input class="w3-input w3-light-grey w3-border-0" id="pwd" type="password" placeholder="Password">
+                    </td>
+                    <td>
+                        <input class="w3-input w3-light-grey w3-border-0" id="cpwd" type="password" placeholder="Confirm Password">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <input class="w3-check" id="terms" type="checkbox">
+                        <label>Terms and Condition</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="w3-center w3-padding-16">
+                        <button class="w3-button w3-blue" style="width: 200px;" onclick="createAccount()"><b>Create</b></button>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+
+        <script type="text/javascript">
+            function createAccount(){
+                var fname = document.getElementById("fname").value;
+                var lname = document.getElementById("lname").value;
+                var country = document.getElementById("country").value;
+                var email = document.getElementById("email").value;
+                var phone = document.getElementById("phone").value;
+                var pwd = document.getElementById("pwd").value;
+                var cpwd = document.getElementById("cpwd").value;
+                var terms = document.getElementById("terms").checked;
+
+                var statusPassword = "";
+                if (pwd == cpwd) {
+                    statusPassword = "Password sama dengan Confirm Password";
+                } else {
+                    statusPassword = "Password tidak sama dengan Confirm Password";
+                }
+
+                console.log("First Name: " + fname);
+                console.log("Last Name: " + lname);
+                console.log("Country: " + country);
+                console.log("Email: " + email);
+                console.log("Phone: " + phone);
+                console.log("Terms and Condition: " + terms);
+                console.log("Keterangan: " + statusPassword);
+            }
+        </script>
+    </body>
+</html>
